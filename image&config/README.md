@@ -1,1 +1,1 @@
-Firmware moved: The Raspberry Pi OS image for the FYSETC Venture-D300 (Venture Delta) has been moved to the FYSETC Venture-D300 repository. Please ensure you download the correct firmware for your printer.
+Firmware moved: The Raspberry Pi OS image for the FYSETC Venture-D300 (Venture Delta) has been moved to the [FYSETC Venture-D300 repository](https://github.com/FYSETC/Venture-D300). Please ensure you download the correct firmware for your printer.
